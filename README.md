@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hi, I'm Alexander 👋
+GIS & Data Automation Developer | Seattle, WA
+
+I'm a GIS and data professional with experience in environmental consulting, geospatial analysis, technical reporting and data processing.
+
+I'm developing independent software solutions focused on GIS, Python and workflow automation.Hi there 👋
 
 <!--
 **CKaspar-H/CKaspar-H** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
