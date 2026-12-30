@@ -6,12 +6,12 @@ I'm a GIS and data professional with experience in environmental consulting, geo
 I'm developing independent software solutions focused on GIS, Python and workflow automation.Hi there 👋
 
 Technical stack
-Python
-ArcGIS Pro
-QGIS
-Git
-Excel
-VS Code
+- Python
+- ArcGIS Pro
+- QGIS
+- Git
+- Excel
+- VS Code
 
 Areas of focus
 - Geospatial analysis
@@ -20,6 +20,7 @@ Areas of focus
 - Business workflow automation
 - Spatial databases
 - Drone and LiDAR data processing
+
 Portfolio roadmap
 - Automated Environmental Data Reporting Tool
 - Air Quality Monitoring Dashboard
